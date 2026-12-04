@@ -1,0 +1,1929 @@
+{
+  "id": "char_4152_morphs",
+  "name": {
+    "en": "Morpheus",
+    "zh": "莫菲丝",
+    "source": "machine",
+    "isMachineTranslation": true
+  },
+  "appellation": "Morpheus",
+  "displayNumber": "VC30",
+  "rarity": 6,
+  "class": "CASTER",
+  "subclass": "Shaper Caster",
+  "faction": "victoria",
+  "position": "RANGED",
+  "tagList": [
+    "Summon",
+    "AoE"
+  ],
+  "servers": [
+    "cn"
+  ],
+  "itemUsage": {
+    "en": "Dreamweaver of Dream Castle, a maverick little fairy.",
+    "zh": "梦城堡的造梦师，特立独行的小仙女。",
+    "source": "machine",
+    "isMachineTranslation": true
+  },
+  "itemDesc": {
+    "en": "Looking a bit familiar? Perhaps you've seen her long ago, deep within some nightmare, or upon the clouds of some sweet dream.",
+    "zh": "有些眼熟？也许你早就见过她了，在某个噩梦的深处，又或是在某个美梦的云端。",
+    "source": "machine",
+    "isMachineTranslation": true
+  },
+  "artist": null,
+  "va": null,
+  "phases": [
+    {
+      "phase": 0,
+      "maxLevel": 50,
+      "rangeId": "3-6",
+      "attributesKeyFrames": [
+        {
+          "level": 1,
+          "data": {
+            "maxHp": 720,
+            "atk": 330,
+            "def": 56,
+            "magicResistance": 10,
+            "cost": 19,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        },
+        {
+          "level": 50,
+          "data": {
+            "maxHp": 1000,
+            "atk": 453,
+            "def": 84,
+            "magicResistance": 10,
+            "cost": 19,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "maxLevel": 80,
+      "rangeId": "3-1",
+      "evolveCost": [
+        {
+          "id": "3251",
+          "count": 5
+        },
+        {
+          "id": "30022",
+          "count": 9
+        },
+        {
+          "id": "30062",
+          "count": 3
+        }
+      ],
+      "attributesKeyFrames": [
+        {
+          "level": 1,
+          "data": {
+            "maxHp": 1000,
+            "atk": 453,
+            "def": 84,
+            "magicResistance": 15,
+            "cost": 21,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        },
+        {
+          "level": 80,
+          "data": {
+            "maxHp": 1299,
+            "atk": 567,
+            "def": 114,
+            "magicResistance": 15,
+            "cost": 21,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "maxLevel": 90,
+      "rangeId": "3-1",
+      "evolveCost": [
+        {
+          "id": "3253",
+          "count": 4
+        },
+        {
+          "id": "30115",
+          "count": 4
+        },
+        {
+          "id": "31064",
+          "count": 6
+        }
+      ],
+      "attributesKeyFrames": [
+        {
+          "level": 1,
+          "data": {
+            "maxHp": 1299,
+            "atk": 567,
+            "def": 114,
+            "magicResistance": 20,
+            "cost": 21,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        },
+        {
+          "level": 90,
+          "data": {
+            "maxHp": 1732,
+            "atk": 675,
+            "def": 138,
+            "magicResistance": 20,
+            "cost": 21,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "skchr_morphs_1",
+      "iconId": null,
+      "levels": [
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 13,
+          "initSp": 2,
+          "blackboard": {
+            "base_atk_scale": 3,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 13,
+          "initSp": 2,
+          "blackboard": {
+            "base_atk_scale": 3.3,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 13,
+          "initSp": 2,
+          "blackboard": {
+            "base_atk_scale": 3.7,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 12,
+          "initSp": 3,
+          "blackboard": {
+            "base_atk_scale": 4,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 12,
+          "initSp": 3,
+          "blackboard": {
+            "base_atk_scale": 4.3,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 12,
+          "initSp": 3,
+          "blackboard": {
+            "base_atk_scale": 4.7,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 11,
+          "initSp": 4,
+          "blackboard": {
+            "base_atk_scale": 5,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 11,
+          "initSp": 4,
+          "blackboard": {
+            "base_atk_scale": 5.3,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 11,
+          "initSp": 4,
+          "blackboard": {
+            "base_atk_scale": 5.7,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        },
+        {
+          "name": {
+            "en": "Stars Hang High",
+            "zh": "群星高高挂",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Deal Arts damage equal to <@ba.vup>{base_atk_scale:0%}</> of ATK to enemy units and Carlton within range. When Carlton is knocked down, increase the damage of the next activation of this skill by <@ba.vup>{extra_atk_scale:0%}</> (stacks up to <@ba.vup>{max_stack_cnt}</> times)\\n<@ba.rem>Can store up to 2 charges. Can attack enemies affected by <$ba.sleep>Sleep</></>",
+            "zh": "对攻击范围内的敌方单位和卡尔顿造成攻击力<@ba.vup>{base_atk_scale:0%}</>的法术伤害，卡尔顿被击倒时使下次该技能的伤害提升<@ba.vup>{extra_atk_scale:0%}</>（最多叠加<@ba.vup>{max_stack_cnt}</>次）\\n<@ba.rem>可充能2次，可以攻击<$ba.sleep>沉睡</>的敌人</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": -1,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 10,
+          "initSp": 5,
+          "blackboard": {
+            "base_atk_scale": 6,
+            "extra_atk_scale": 0.15,
+            "max_stack_cnt": 5
+          }
+        }
+      ],
+      "masteryCosts": [
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 8
+            },
+            {
+              "id": "31034",
+              "count": 4
+            },
+            {
+              "id": "30013",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 12
+            },
+            {
+              "id": "30054",
+              "count": 4
+            },
+            {
+              "id": "31104",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 15
+            },
+            {
+              "id": "30155",
+              "count": 6
+            },
+            {
+              "id": "30054",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skillId": "skchr_morphs_2",
+      "iconId": null,
+      "levels": [
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 35,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.3,
+            "attack_speed": 48,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 2.5,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 31,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 35,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.38,
+            "attack_speed": 51,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 2.5,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 32,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 35,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.46,
+            "attack_speed": 54,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 2.5,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 33,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 34,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.53,
+            "attack_speed": 57,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 3,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 34,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 34,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.61,
+            "attack_speed": 60,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 3,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 35,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 34,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.69,
+            "attack_speed": 63,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 3,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 36,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 33,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.77,
+            "attack_speed": 66,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 3.5,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 37,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 32,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.84,
+            "attack_speed": 69,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 3.5,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 38,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 31,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 1.92,
+            "attack_speed": 72,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 3.5,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Quiet Alarm",
+            "zh": "闹钟静悄悄",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, ATK Speed <@ba.vup>+{attack_speed:0}</>, and simultaneously attack <@ba.vup>{attack@max_target:0}</> enemies. Morpheus's and Carlton's attacks have a <@ba.vup>{attack@sleep_prob:0%}</> chance to inflict <$ba.sleep>Sleep</> on the target for <@ba.vup>{attack@sleep}</> seconds; Carlton summon limit <@ba.vup>+{talent@skill_token_cnt_add:0}</>; during the skill, enemy <$ba.sleep>Sleep</> becomes <$ba.nightmare>Nightmare</>, and Morpheus prioritizes attacking enemies in <$ba.nightmare>Nightmare</>; when enemies awaken from <$ba.nightmare>Nightmare</>, Morpheus deals Arts damage equal to <@ba.vup>{attack@wake_atk_scale:0%}</> of ATK to their surroundings\\n<@ba.rem>When an enemy enters <$ba.nightmare>Nightmare</>, additionally summons a Carlton at their location</>",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，攻击速度<@ba.vup>+{attack_speed:0}</>且同时攻击<@ba.vup>{attack@max_target:0}</>个敌人，莫菲丝和卡尔顿的伤害有<@ba.vup>{attack@sleep_prob:0%}</>概率使目标<$ba.sleep>沉睡</><@ba.vup>{attack@sleep}</>秒；卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>；技能期间，敌人的<$ba.sleep>沉睡</>会变为<$ba.nightmare>噩梦</>，莫菲丝优先攻击<$ba.nightmare>噩梦</>中的敌人；敌人从<$ba.nightmare>噩梦</>惊醒时，莫菲丝对其周围造成攻击力<@ba.vup>{attack@wake_atk_scale:0%}</>的法术伤害\\n<@ba.rem>当敌人进入<$ba.nightmare>噩梦</>时，优先于其所在位置额外召唤一只卡尔顿</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 40,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 30,
+          "initSp": 18,
+          "blackboard": {
+            "atk": 2,
+            "attack_speed": 75,
+            "attack@sleep_prob": 0.2,
+            "attack@sleep": 4,
+            "attack@wake_atk_scale": 3,
+            "attack@max_target": 4,
+            "talent@skill_token_cnt_add": 3
+          }
+        }
+      ],
+      "masteryCosts": [
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 8
+            },
+            {
+              "id": "31064",
+              "count": 4
+            },
+            {
+              "id": "31023",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 12
+            },
+            {
+              "id": "31084",
+              "count": 4
+            },
+            {
+              "id": "31074",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 15
+            },
+            {
+              "id": "30145",
+              "count": 6
+            },
+            {
+              "id": "31084",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skillId": "skchr_morphs_3",
+      "iconId": null,
+      "levels": [
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1,
+            "attack@atk_scale": 1.8,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.05,
+            "attack@atk_scale": 1.8,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.1,
+            "attack@atk_scale": 1.8,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 31,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.15,
+            "attack@atk_scale": 1.9,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 31,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.2,
+            "attack@atk_scale": 1.9,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 31,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.25,
+            "attack@atk_scale": 1.9,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 32,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.3,
+            "attack@atk_scale": 2,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 33,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.35,
+            "attack@atk_scale": 2.1,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 34,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.4,
+            "attack@atk_scale": 2.2,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        },
+        {
+          "name": {
+            "en": "Endless Dreams",
+            "zh": "美梦无尽时",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Attack range increases, ATK <@ba.vup>+{atk:0%}</>, simultaneously attack <@ba.vup>{attack@max_target:0}</> targets dealing Arts damage equal to <@ba.vup>{attack@atk_scale:0%}</> of ATK, and deal Arts damage equal to <@ba.vup>{attack@splash_atk_scale:0%}</> of ATK to other enemies and Carltons surrounding the targets; immediately summon <@ba.vup>{spawn_cnt_start:0}</> Carltons and increase Carlton summon limit by <@ba.vup>{talent@skill_token_cnt_add:0}</>. When knocked down, has a <@ba.vup>{talent@skill_spawn_prob:0%}</> chance to additionally generate 1 Carlton at another location\\n<@ba.rem>During the skill, {damage_morphs_resistance:0%} of Physical and Arts damage taken by Morpheus is directly transferred to the Carlton with the lowest HP to bear. Can attack enemies affected by <$ba.sleep>Sleep</></>\\n<@ba.rem>Deploying the Operator onto a Carlton's location will knock it down</>",
+            "zh": "攻击范围扩大，攻击力<@ba.vup>+{atk:0%}</>，同时攻击<@ba.vup>{attack@max_target:0}</>个目标造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，并对目标周围其他敌人和卡尔顿造成攻击力<@ba.vup>{attack@splash_atk_scale:0%}</>的法术伤害；立即召唤<@ba.vup>{spawn_cnt_start:0}</>只卡尔顿且卡尔顿召唤上限<@ba.vup>+{talent@skill_token_cnt_add:0}</>，被击倒时有<@ba.vup>{talent@skill_spawn_prob:0%}</>概率在其他位置额外生成1只卡尔顿\\n<@ba.rem>技能期间，莫菲丝受到物理和法术伤害的{damage_morphs_resistance:0%}直接转移给生命值最低的卡尔顿承担，可以攻击<$ba.sleep>沉睡</>的敌人</>\\n<@ba.rem>干员部署在卡尔顿所在位置时会将其击倒</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": "3-21",
+          "skillType": "MANUAL",
+          "duration": 35,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 30,
+          "blackboard": {
+            "atk": 1.6,
+            "attack@atk_scale": 2.3,
+            "attack@splash_atk_scale": 1.05,
+            "attack@max_target": 2,
+            "spawn_cnt_start": 4,
+            "talent@skill_token_cnt_add": 2,
+            "talent@skill_spawn_prob": 0.25,
+            "damage_morphs_resistance": 0.9,
+            "damage_ghost_scale": 0.9
+          }
+        }
+      ],
+      "masteryCosts": [
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 8
+            },
+            {
+              "id": "30044",
+              "count": 4
+            },
+            {
+              "id": "30033",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 12
+            },
+            {
+              "id": "31044",
+              "count": 4
+            },
+            {
+              "id": "31094",
+              "count": 9
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 15
+            },
+            {
+              "id": "30165",
+              "count": 6
+            },
+            {
+              "id": "31044",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "allSkillLvlup": [
+    {
+      "unlockCond": {
+        "phase": 0,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3301",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 0,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3301",
+          "count": 5
+        },
+        {
+          "id": "30041",
+          "count": 5
+        },
+        {
+          "id": "30021",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 0,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3302",
+          "count": 8
+        },
+        {
+          "id": "30052",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 1,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3302",
+          "count": 8
+        },
+        {
+          "id": "30062",
+          "count": 3
+        },
+        {
+          "id": "30032",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 1,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3302",
+          "count": 8
+        },
+        {
+          "id": "31023",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 1,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3303",
+          "count": 8
+        },
+        {
+          "id": "30033",
+          "count": 5
+        },
+        {
+          "id": "31093",
+          "count": 4
+        }
+      ]
+    }
+  ],
+  "talents": [
+    {
+      "candidates": [
+        {
+          "name": {
+            "en": "A Basket of Carltons",
+            "zh": "卡尔顿一箩筐",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Summon a Carlton when an enemy within attack range is knocked down, up to 2 Carltons; if unable to summon again, stack an extra Carlton onto an existing one; Carltons have a 40% chance to respawn after being knocked down (guaranteed to respawn if knocked down by Morpheus)",
+            "zh": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤2只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有40%概率重生（被莫菲丝击倒则必定重生）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 0,
+            "level": 1,
+            "potential": 0
+          },
+          "blackboard": {
+            "max_token_cnt": 2,
+            "block_cnt": 1,
+            "spawn_prob": 0.4,
+            "spawn_prob_morphs": 1
+          }
+        },
+        {
+          "name": {
+            "en": "A Basket of Carltons",
+            "zh": "卡尔顿一箩筐",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Summon a Carlton when an enemy within attack range is knocked down, up to 2 Carltons; if unable to summon again, stack an extra Carlton onto an existing one; Carltons have a 48% <@ba.talpu>（+8%）</> chance to respawn after being knocked down (guaranteed to respawn if knocked down by Morpheus)",
+            "zh": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤2只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有48%<@ba.talpu>（+8%）</>概率重生（被莫菲丝击倒则必定重生）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 0,
+            "level": 1,
+            "potential": 2
+          },
+          "blackboard": {
+            "max_token_cnt": 2,
+            "block_cnt": 1,
+            "spawn_prob": 0.48,
+            "spawn_prob_morphs": 1
+          }
+        },
+        {
+          "name": {
+            "en": "A Basket of Carltons",
+            "zh": "卡尔顿一箩筐",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Summon a Carlton when an enemy within attack range is knocked down, up to 3 Carltons; if unable to summon again, stack an extra Carlton onto an existing one; Carltons have a 50% chance to respawn after being knocked down (guaranteed to respawn if knocked down by Morpheus)",
+            "zh": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤3只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有50%概率重生（被莫菲丝击倒则必定重生）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 1,
+            "level": 1,
+            "potential": 0
+          },
+          "blackboard": {
+            "max_token_cnt": 3,
+            "block_cnt": 1,
+            "spawn_prob": 0.5,
+            "spawn_prob_morphs": 1
+          }
+        },
+        {
+          "name": {
+            "en": "A Basket of Carltons",
+            "zh": "卡尔顿一箩筐",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Summon a Carlton when an enemy within attack range is knocked down, up to 3 Carltons; if unable to summon again, stack an extra Carlton onto an existing one; Carltons have a 58% <@ba.talpu>（+8%）</> chance to respawn after being knocked down (guaranteed to respawn if knocked down by Morpheus)",
+            "zh": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤3只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有58%<@ba.talpu>（+8%）</>概率重生（被莫菲丝击倒则必定重生）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 1,
+            "level": 1,
+            "potential": 2
+          },
+          "blackboard": {
+            "max_token_cnt": 3,
+            "block_cnt": 1,
+            "spawn_prob": 0.58,
+            "spawn_prob_morphs": 1
+          }
+        },
+        {
+          "name": {
+            "en": "A Basket of Carltons",
+            "zh": "卡尔顿一箩筐",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Summon a Carlton when an enemy within attack range is knocked down, up to 4 Carltons; if unable to summon again, stack an extra Carlton onto an existing one; Carltons have a 60% chance to respawn after being knocked down (guaranteed to respawn if knocked down by Morpheus)",
+            "zh": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤4只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有60%概率重生（被莫菲丝击倒则必定重生）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 2,
+            "level": 1,
+            "potential": 0
+          },
+          "blackboard": {
+            "max_token_cnt": 4,
+            "block_cnt": 1,
+            "spawn_prob": 0.6,
+            "spawn_prob_morphs": 1
+          }
+        },
+        {
+          "name": {
+            "en": "A Basket of Carltons",
+            "zh": "卡尔顿一箩筐",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Summon a Carlton when an enemy within attack range is knocked down, up to 4 Carltons; if unable to summon again, stack an extra Carlton onto an existing one; Carltons have a 68% <@ba.talpu>（+8%）</> chance to respawn after being knocked down (guaranteed to respawn if knocked down by Morpheus)",
+            "zh": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤4只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有68%<@ba.talpu>（+8%）</>概率重生（被莫菲丝击倒则必定重生）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 2,
+            "level": 1,
+            "potential": 2
+          },
+          "blackboard": {
+            "max_token_cnt": 4,
+            "block_cnt": 1,
+            "spawn_prob": 0.68,
+            "spawn_prob_morphs": 1
+          }
+        }
+      ]
+    },
+    {
+      "candidates": [
+        {
+          "name": {
+            "en": "Bumping Waltz",
+            "zh": "碰碰撞圆舞曲",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "When a Carlton is knocked down, it crashes into a random surrounding enemy, inflicting Arts damage equal to 10% of Morpheus's ATK every 0.1 seconds (lasts for 0.5 seconds, non-stackable); when a Carlton deals damage to an enemy, causes Morpheus to ignore 0.8 of their RES (stacks up to 15 times)",
+            "zh": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力10%的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其0.8法术抗性（最多叠加15层）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 2,
+            "level": 1,
+            "potential": 0
+          },
+          "blackboard": {
+            "damage_scale": 0.1,
+            "pen_per_stack": 0.8,
+            "morphs_t_2[penetrate].max_stack_cnt": 15,
+            "range_radius": 1.5,
+            "damage_duration": 0.5,
+            "interval": 0.1
+          }
+        },
+        {
+          "name": {
+            "en": "Bumping Waltz",
+            "zh": "碰碰撞圆舞曲",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "When a Carlton is knocked down, it crashes into a random surrounding enemy, inflicting Arts damage equal to 14% <@ba.talpu>（+4%）</> of Morpheus's ATK every 0.1 seconds (lasts for 0.5 seconds, non-stackable); when a Carlton deals damage to an enemy, causes Morpheus to ignore 1 <@ba.talpu>（+0.2）</> of their RES (stacks up to 18 <@ba.talpu>（+3）</> times)",
+            "zh": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力14%<@ba.talpu>（+4%）</>的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其1<@ba.talpu>（+0.2）</>法术抗性（最多叠加18<@ba.talpu>（+3）</>层）",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 2,
+            "level": 1,
+            "potential": 4
+          },
+          "blackboard": {
+            "damage_scale": 0.14,
+            "pen_per_stack": 1,
+            "morphs_t_2[penetrate].max_stack_cnt": 18,
+            "range_radius": 1.5,
+            "damage_duration": 0.5,
+            "interval": 0.1
+          }
+        }
+      ]
+    }
+  ],
+  "potentialRanks": [
+    {
+      "type": "BUFF",
+      "description": {
+        "en": "DP Cost -1",
+        "zh": "部署费用-1",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "CUSTOM",
+      "description": {
+        "en": "First Talent enhancement",
+        "zh": "第一天赋效果增强",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "BUFF",
+      "description": {
+        "en": "ATK +27",
+        "zh": "攻击力+27",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "CUSTOM",
+      "description": {
+        "en": "Second Talent enhancement",
+        "zh": "第二天赋效果增强",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "BUFF",
+      "description": {
+        "en": "DP Cost -1",
+        "zh": "部署费用-1",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    }
+  ],
+  "favorKeyFrames": [
+    {
+      "level": 0,
+      "data": {}
+    },
+    {
+      "level": 50,
+      "data": {
+        "atk": 60
+      }
+    }
+  ],
+  "modules": [
+    {
+      "id": "uniequip_001_morphs",
+      "name": {
+        "en": "Morpheus's Badge",
+        "zh": "莫菲丝证章",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "type": "INITIAL",
+      "typeName2": "",
+      "icon": "uniequip_001_morphs",
+      "description": {
+        "en": "Operator Morpheus excels at creating and commanding \"Carltons\" in combat.\nPer field operations department resolution,\nclassified as a Caster Operator fulfilling Tactician duties for field missions.\nThis badge is specially awarded\nas certification.",
+        "zh": "干员莫菲丝擅长在战斗中创造并驭使“卡尔顿”\n根据外勤部门决议\n在外勤任务中划分为术师干员，行使塑灵术师职责\n特别颁发此证章\n以兹证明",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "servers": [
+        "cn"
+      ]
+    },
+    {
+      "id": "uniequip_002_morphs",
+      "name": {
+        "en": "Whispering Time",
+        "zh": "低语时光",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "type": "ADVANCED",
+      "typeName2": "X",
+      "icon": "uniequip_002_morphs",
+      "description": {
+        "en": "Morpheus couldn't believe her ears. Why would Wolfe ask her to take him to the library to read books?\n\"Can't you go by yourself?\" How could a dreamweaver of Dream Castle spend time on dry, boring books?\n\"But looking like this, I can't even enter the Londinium Library. Please, Morpheus.\"\nSuch audacity from Wolfe. Morpheus thought huffily that Wolfe had been getting more and more disobedient lately, repeatedly proposing his own ideas, and now even making demands of her.\nMorpheus, having recovered her heart, would occasionally wander around Londinium. Wolfe, insisting on accompanying her as a bodyguard, stuffed himself into a doll slightly different from the \"outer garments\" frequently used by other Carltons so as not to attract attention. When they passed the Londinium Library for the fifth time and Wolfe gazed longingly at the doors, Morpheus finally couldn't hold back anymore.\n\"I'll take you in, alright? Just this once!\" Who called her a merciful little fairy?\nSo Morpheus carried Wolfe into the Londinium Library. Wolfe's plush doll had three eyes, making it look like a baring-teethed black Zalak-beast. Little Wolfe's vision couldn't capture a whole page at all, so he could only have Morpheus read to him. Morpheus's voice was lazy, and when she reached a certain point, stumbling on a tongue-twister, a soft chuckle immediately came from her arms. She grew irritated out of embarrassment and lowered her head; Wolfe didn't move at all, acting like a real doll.\nMorpheus continued reading, quietly reaching for a small cookie hidden by her skirt. The chocolate chips melted on the tip of her tongue, making even her storytelling voice muffled and indistinct.\n\"And so the hero... um... passed through... crunch crunch... the forest...\"\n\"Morpheus, were you sneaking snacks?\"\nOperator and doll whispered back and forth. Morpheus's gaze drifted from the edge of the book page to a round table against the wall nearby. A young mother was reading a storybook with her daughter. The girl sat on her lap, and the mother smiled, leaning down to kiss her forehead.\nThe fellow inside the doll poked Morpheus's palm with a furry paw, trying to stop her hand from reaching for the snacks.\n\"Mom! The doll moved!\"\nThe girl's crisp cry drew the young mother's attention, earning a few soft words of reproach. Morpheus's page-turning motion unconsciously stopped.\nInstead, in a corner out of the adults' sight, she quietly lifted a corner of her coat's hem. The Carltons hidden inside poked their heads out one by one, curiously gazing at the girl, casting bright starlight into her eyes. The girl cried out in surprise, but when the young mother turned her head following her daughter's gaze, Morpheus was already sitting upright, pretending to read the book. No matter how she looked at it, it was just a Perro girl hugging a doll and talking softly to it.\nAfter that, a legend spread among the children of Londinium about a fairy holding a doll who occasionally appeared in the library.",
+        "zh": "莫菲丝简直不敢相信自己的耳朵，沃尔夫居然会要求自己带他去图书馆看书？\n“你自己去不就好了？”梦城堡的造梦师怎么会把时间花在干巴巴的书本上。\n“但我这个样子根本进不了伦蒂尼姆图书馆，拜托了，莫菲丝。”\n区区沃尔夫，居然敢蹬鼻子上脸。莫菲丝气鼓鼓地想，最近沃尔夫真是越来越不听话了，三番四次地提出自己的想法，现在还会要求她了。\n找回心的莫菲丝偶尔会去伦蒂尼姆闲逛，而坚持要作为保镖同行的沃尔夫，为了不引人注目，把自己塞进了那只和其他卡尔顿经常使用的“外套”稍有不同的玩偶里。当第五次路过伦蒂尼姆图书馆，沃尔夫眼巴巴地望向大门时，莫菲丝终于忍不住了。\n“我带你进去好了吧，就这一次！”谁叫她是仁慈的小仙女呢。\n于是莫菲丝抱着沃尔夫走进伦蒂尼姆图书馆。沃尔夫的毛绒玩偶长着三只眼睛，看上去就像一只龇牙咧嘴的黑色牙兽，小小沃尔夫的视野根本囊括不了整面书页，他只能让莫菲丝读给他听。莫菲丝的声音懒洋洋的，读到某处，卡在拗口的词语上，怀里立刻传来轻轻的笑声。她恼羞成怒，低下头，沃尔夫一动不动，像个真正的玩偶一样。\n莫菲丝继续读，她悄悄摸向裙子旁藏着的小饼干，巧克力碎在舌尖融化开，连带着读故事的声音都变得含糊不清。\n“于是勇者……唔……穿过了……嘎吱嘎吱……森林……”\n“莫菲丝，你是不是偷吃东西了？”\n一人一玩偶叽叽喳喳地低语着，莫菲丝的视线从书页边缘溜出去，落在不远处靠墙的一张圆桌旁。年轻的母亲正和女儿一起读着故事书，女孩坐在她膝头，母亲笑着俯下身，亲了亲她的额发。\n玩偶里的家伙用毛茸茸的爪子顶了顶莫菲丝的掌心，试图阻止她伸向点心的手。\n“妈妈！玩偶会动！”\n女孩清脆的喊声引来年轻母亲的注视，换来几句柔声的责备。莫菲丝翻动书页的动作不知不觉停了下来。\n但她只是在大人们视线不及的角落，悄悄掀起大衣后摆的一角。藏在里面的卡尔顿一只接一只探出脑袋，好奇地朝女孩张望，在她的眼中洒下明亮的星光。女孩惊叫起来，可当年轻母亲顺着女儿的目光转头时，莫菲丝已经端端正正坐好，装模作样地读起书来。无论她再怎么看，那里都只是一个佩洛少女抱着玩偶，轻声跟它说着话而已。\n在那之后，伦蒂尼姆的孩子们之间流传起一个传说，有关图书馆里偶尔会出现的，抱着玩偶的妖精。",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "servers": [
+        "cn"
+      ],
+      "itemCost": {
+        "1": [
+          {
+            "id": "mod_unlock_token",
+            "count": 4
+          },
+          {
+            "id": "30145",
+            "count": 2
+          },
+          {
+            "id": "4001",
+            "count": 80000
+          }
+        ],
+        "2": [
+          {
+            "id": "mod_unlock_token",
+            "count": 4
+          },
+          {
+            "id": "mod_update_token_1",
+            "count": 60
+          },
+          {
+            "id": "30165",
+            "count": 3
+          },
+          {
+            "id": "4001",
+            "count": 100000
+          }
+        ],
+        "3": [
+          {
+            "id": "mod_unlock_token",
+            "count": 4
+          },
+          {
+            "id": "mod_update_token_2",
+            "count": 20
+          },
+          {
+            "id": "30115",
+            "count": 4
+          },
+          {
+            "id": "4001",
+            "count": 120000
+          }
+        ]
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "stats": {
+            "max_hp": 100,
+            "atk": 40
+          },
+          "parts": [
+            {
+              "target": "TRAIT",
+              "candidates": [
+                {
+                  "overrideDescription": {
+                    "en": "Attacks deal <@ba.kw>Arts damage</>, can generate <@ba.kw>Summons</> by knocking down enemies, can attack enemies blocked by her own <@ba.kw>Summons</>, and ATK increases to <@ba.kw>115%</>",
+                    "zh": "攻击造成<@ba.kw>法术伤害</>，可以通过击倒敌人生成<@ba.kw>召唤物</>，可攻击到自身<@ba.kw>召唤物</>阻挡的敌人且攻击力提升至<@ba.kw>115%</>",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "atk_scale": 1.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 4
+            },
+            {
+              "id": "30145",
+              "count": 2
+            },
+            {
+              "id": "4001",
+              "count": 80000
+            }
+          ]
+        },
+        {
+          "stage": 2,
+          "stats": {
+            "max_hp": 140,
+            "atk": 50
+          },
+          "parts": [
+            {
+              "target": "TRAIT",
+              "candidates": [
+                {
+                  "overrideDescription": {
+                    "en": "Attacks deal <@ba.kw>Arts damage</>, can generate <@ba.kw>Summons</> by knocking down enemies, can attack enemies blocked by her own <@ba.kw>Summons</>, and ATK increases to <@ba.kw>115%</>",
+                    "zh": "攻击造成<@ba.kw>法术伤害</>，可以通过击倒敌人生成<@ba.kw>召唤物</>，可攻击到自身<@ba.kw>召唤物</>阻挡的敌人且攻击力提升至<@ba.kw>115%</>",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "atk_scale": 1.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT_DATA_ONLY",
+              "candidates": [
+                {
+                  "upgradeDescription": {
+                    "en": "When a Carlton is knocked down, it crashes into a random surrounding enemy, inflicting Arts damage equal to 13% of Morpheus's ATK every 0.1 seconds (lasts for 0.5 seconds, non-stackable); when a Carlton deals damage to an enemy, causes Morpheus to ignore 0.9 of their RES (stacks up to 15 times)",
+                    "zh": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力13%的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其0.9法术抗性（最多叠加15层）",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "damage_scale": 0.13,
+                    "pen_per_stack": 0.9,
+                    "damage_duration": 0.5,
+                    "interval": 0.1,
+                    "range_radius": 1.5,
+                    "morphs_t_2[penetrate].max_stack_cnt": 15
+                  },
+                  "requiredPotentialRank": 0
+                },
+                {
+                  "upgradeDescription": {
+                    "en": "When a Carlton is knocked down, it crashes into a random surrounding enemy, inflicting Arts damage equal to 17% <@ba.talpu>（+4%）</> of Morpheus's ATK every 0.1 seconds (lasts for 0.5 seconds, non-stackable); when a Carlton deals damage to an enemy, causes Morpheus to ignore 1.1 <@ba.talpu>（+0.2）</> of their RES (stacks up to 18 <@ba.talpu>（+3）</> times)",
+                    "zh": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力17%<@ba.talpu>（+4%）</>的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其1.1<@ba.talpu>（+0.2）</>法术抗性（最多叠加18<@ba.talpu>（+3）</>层）",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "damage_scale": 0.17,
+                    "pen_per_stack": 1.1,
+                    "damage_duration": 0.5,
+                    "interval": 0.1,
+                    "range_radius": 1.5,
+                    "morphs_t_2[penetrate].max_stack_cnt": 18
+                  },
+                  "requiredPotentialRank": 4
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 4
+            },
+            {
+              "id": "mod_update_token_1",
+              "count": 60
+            },
+            {
+              "id": "30165",
+              "count": 3
+            },
+            {
+              "id": "4001",
+              "count": 100000
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "stats": {
+            "max_hp": 180,
+            "atk": 60
+          },
+          "parts": [
+            {
+              "target": "TRAIT",
+              "candidates": [
+                {
+                  "overrideDescription": {
+                    "en": "Attacks deal <@ba.kw>Arts damage</>, can generate <@ba.kw>Summons</> by knocking down enemies, can attack enemies blocked by her own <@ba.kw>Summons</>, and ATK increases to <@ba.kw>115%</>",
+                    "zh": "攻击造成<@ba.kw>法术伤害</>，可以通过击倒敌人生成<@ba.kw>召唤物</>，可攻击到自身<@ba.kw>召唤物</>阻挡的敌人且攻击力提升至<@ba.kw>115%</>",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "atk_scale": 1.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT_DATA_ONLY",
+              "candidates": [
+                {
+                  "upgradeDescription": {
+                    "en": "When a Carlton is knocked down, it crashes into a random surrounding enemy, inflicting Arts damage equal to 15% of Morpheus's ATK every 0.1 seconds (lasts for 0.5 seconds, non-stackable); when a Carlton deals damage to an enemy, causes Morpheus to ignore 1 of their RES (stacks up to 15 times)",
+                    "zh": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力15%的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其1法术抗性（最多叠加15层）",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "damage_scale": 0.15,
+                    "pen_per_stack": 1,
+                    "damage_duration": 0.5,
+                    "interval": 0.1,
+                    "range_radius": 1.5,
+                    "morphs_t_2[penetrate].max_stack_cnt": 15
+                  },
+                  "requiredPotentialRank": 0
+                },
+                {
+                  "upgradeDescription": {
+                    "en": "When a Carlton is knocked down, it crashes into a random surrounding enemy, inflicting Arts damage equal to 19% <@ba.talpu>（+4%）</> of Morpheus's ATK every 0.1 seconds (lasts for 0.5 seconds, non-stackable); when a Carlton deals damage to an enemy, causes Morpheus to ignore 1.2 <@ba.talpu>（+0.2）</> of their RES (stacks up to 18 <@ba.talpu>（+3）</> times)",
+                    "zh": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力19%<@ba.talpu>（+4%）</>的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其1.2<@ba.talpu>（+0.2）</>法术抗性（最多叠加18<@ba.talpu>（+3）</>层）",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "damage_scale": 0.19,
+                    "pen_per_stack": 1.2,
+                    "damage_duration": 0.5,
+                    "interval": 0.1,
+                    "range_radius": 1.5,
+                    "morphs_t_2[penetrate].max_stack_cnt": 18
+                  },
+                  "requiredPotentialRank": 4
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 4
+            },
+            {
+              "id": "mod_update_token_2",
+              "count": 20
+            },
+            {
+              "id": "30115",
+              "count": 4
+            },
+            {
+              "id": "4001",
+              "count": 120000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1352 @@
+{
+  "id": "char_4241_renatu",
+  "name": {
+    "en": "Renature",
+    "zh": "初旬",
+    "source": "machine",
+    "isMachineTranslation": true
+  },
+  "appellation": "Renature",
+  "displayNumber": "VC32",
+  "rarity": 5,
+  "class": "MEDIC",
+  "subclass": "Incantation Medic",
+  "faction": "victoria",
+  "position": "RANGED",
+  "tagList": [
+    "Healing",
+    "DPS"
+  ],
+  "servers": [
+    "cn"
+  ],
+  "itemUsage": {
+    "en": "Lucilla Opal once fancied herself a mature adult and a wise, rational realist.",
+    "zh": "露希拉·奥帕尔，曾自诩是位成熟的大人、明智而理性的现实主义者。",
+    "source": "machine",
+    "isMachineTranslation": true
+  },
+  "itemDesc": {
+    "en": "Today, she has decided to return to being a childish dreamer.",
+    "zh": "如今她决定重新做回一个幼稚的梦想家。",
+    "source": "machine",
+    "isMachineTranslation": true
+  },
+  "artist": null,
+  "va": null,
+  "phases": [
+    {
+      "phase": 0,
+      "maxLevel": 50,
+      "rangeId": "3-1",
+      "attributesKeyFrames": [
+        {
+          "level": 1,
+          "data": {
+            "maxHp": 768,
+            "atk": 192,
+            "def": 44,
+            "magicResistance": 10,
+            "cost": 17,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        },
+        {
+          "level": 50,
+          "data": {
+            "maxHp": 1011,
+            "atk": 316,
+            "def": 64,
+            "magicResistance": 10,
+            "cost": 17,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "maxLevel": 70,
+      "rangeId": "3-3",
+      "evolveCost": [
+        {
+          "id": "3261",
+          "count": 4
+        },
+        {
+          "id": "30062",
+          "count": 3
+        },
+        {
+          "id": "30052",
+          "count": 2
+        }
+      ],
+      "attributesKeyFrames": [
+        {
+          "level": 1,
+          "data": {
+            "maxHp": 1011,
+            "atk": 316,
+            "def": 64,
+            "magicResistance": 15,
+            "cost": 19,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        },
+        {
+          "level": 70,
+          "data": {
+            "maxHp": 1204,
+            "atk": 440,
+            "def": 80,
+            "magicResistance": 15,
+            "cost": 19,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "maxLevel": 80,
+      "rangeId": "3-3",
+      "evolveCost": [
+        {
+          "id": "3263",
+          "count": 3
+        },
+        {
+          "id": "31024",
+          "count": 8
+        },
+        {
+          "id": "31043",
+          "count": 10
+        }
+      ],
+      "attributesKeyFrames": [
+        {
+          "level": 1,
+          "data": {
+            "maxHp": 1204,
+            "atk": 440,
+            "def": 80,
+            "magicResistance": 20,
+            "cost": 19,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        },
+        {
+          "level": 80,
+          "data": {
+            "maxHp": 1400,
+            "atk": 550,
+            "def": 100,
+            "magicResistance": 20,
+            "cost": 19,
+            "blockCnt": 1,
+            "moveSpeed": 1,
+            "attackSpeed": 100,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80,
+            "hpRecoveryPerSec": 0,
+            "spRecoveryPerSec": 1
+          }
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "skchr_renatu_1",
+      "iconId": null,
+      "levels": [
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 6,
+          "initSp": 0,
+          "blackboard": {
+            "atk_scale": 1.4
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 6,
+          "initSp": 0,
+          "blackboard": {
+            "atk_scale": 1.5
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 6,
+          "initSp": 0,
+          "blackboard": {
+            "atk_scale": 1.6
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 6,
+          "initSp": 1,
+          "blackboard": {
+            "atk_scale": 1.7
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 6,
+          "initSp": 1,
+          "blackboard": {
+            "atk_scale": 1.8
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 6,
+          "initSp": 1,
+          "blackboard": {
+            "atk_scale": 1.9
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 5,
+          "initSp": 2,
+          "blackboard": {
+            "atk_scale": 2
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 5,
+          "initSp": 2,
+          "blackboard": {
+            "atk_scale": 2.1
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 5,
+          "initSp": 3,
+          "blackboard": {
+            "atk_scale": 2.3
+          }
+        },
+        {
+          "name": {
+            "en": "Touchless Rescue",
+            "zh": "无接触救助",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "The next attack's ATK increases to <@ba.vup>{atk_scale:0%}</>, and the triggered Talent additionally heals one target",
+            "zh": "下次攻击的攻击力提升至<@ba.vup>{atk_scale:0%}</>，且触发的特性额外治疗一个目标",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "AUTO",
+          "duration": 0,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 4,
+          "initSp": 3,
+          "blackboard": {
+            "atk_scale": 2.5
+          }
+        }
+      ],
+      "masteryCosts": [
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 5
+            },
+            {
+              "id": "31014",
+              "count": 3
+            },
+            {
+              "id": "30033",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 6
+            },
+            {
+              "id": "31044",
+              "count": 3
+            },
+            {
+              "id": "31094",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 10
+            },
+            {
+              "id": "30165",
+              "count": 4
+            },
+            {
+              "id": "31064",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "skillId": "skchr_renatu_2",
+      "iconId": null,
+      "levels": [
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 40,
+          "initSp": 0,
+          "blackboard": {
+            "atk": 0.3,
+            "trigger_limit": 5,
+            "bind_duration": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 40,
+          "initSp": 0,
+          "blackboard": {
+            "atk": 0.35,
+            "trigger_limit": 5,
+            "bind_duration": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 40,
+          "initSp": 0,
+          "blackboard": {
+            "atk": 0.4,
+            "trigger_limit": 5,
+            "bind_duration": 3
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 5,
+          "blackboard": {
+            "atk": 0.45,
+            "trigger_limit": 5,
+            "bind_duration": 3.5
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 5,
+          "blackboard": {
+            "atk": 0.5,
+            "trigger_limit": 5,
+            "bind_duration": 3.5
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 37,
+          "initSp": 5,
+          "blackboard": {
+            "atk": 0.55,
+            "trigger_limit": 5,
+            "bind_duration": 3.5
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 35,
+          "initSp": 10,
+          "blackboard": {
+            "atk": 0.6,
+            "trigger_limit": 5,
+            "bind_duration": 4
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 34,
+          "initSp": 10,
+          "blackboard": {
+            "atk": 0.75,
+            "trigger_limit": 5,
+            "bind_duration": 4
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 33,
+          "initSp": 10,
+          "blackboard": {
+            "atk": 0.9,
+            "trigger_limit": 5,
+            "bind_duration": 4.5
+          }
+        },
+        {
+          "name": {
+            "en": "Mark-Recapture",
+            "zh": "标志重捕法",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "ATK <@ba.vup>+{atk:0%}</>, and attacks two enemies simultaneously; while the skill is active, up to <@ba.vup>{trigger_limit}</> different enemies are <$ba.root>Bound</> for <@ba.vup>{bind_duration}</>s upon entering Chu Xun's attack range",
+            "zh": "攻击力<@ba.vup>+{atk:0%}</>，同时攻击两名敌人；技能持续期间，使至多<@ba.vup>{trigger_limit}</>个不同敌人进入初旬攻击范围后被<$ba.root>束缚</><@ba.vup>{bind_duration}</>秒",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "rangeId": null,
+          "skillType": "MANUAL",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 30,
+          "initSp": 15,
+          "blackboard": {
+            "atk": 1,
+            "trigger_limit": 5,
+            "bind_duration": 5
+          }
+        }
+      ],
+      "masteryCosts": [
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 5
+            },
+            {
+              "id": "31114",
+              "count": 3
+            },
+            {
+              "id": "31063",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 6
+            },
+            {
+              "id": "31054",
+              "count": 3
+            },
+            {
+              "id": "30014",
+              "count": 7
+            }
+          ]
+        },
+        {
+          "unlockCond": {
+            "phase": 2,
+            "level": 1
+          },
+          "levelUpCost": [
+            {
+              "id": "3303",
+              "count": 10
+            },
+            {
+              "id": "30115",
+              "count": 4
+            },
+            {
+              "id": "30044",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "allSkillLvlup": [
+    {
+      "unlockCond": {
+        "phase": 0,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3301",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 0,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3301",
+          "count": 4
+        },
+        {
+          "id": "30021",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 0,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3302",
+          "count": 6
+        },
+        {
+          "id": "30032",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 1,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3302",
+          "count": 6
+        },
+        {
+          "id": "30042",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 1,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3302",
+          "count": 6
+        },
+        {
+          "id": "30043",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "unlockCond": {
+        "phase": 1,
+        "level": 1
+      },
+      "lvlUpCost": [
+        {
+          "id": "3303",
+          "count": 6
+        },
+        {
+          "id": "31093",
+          "count": 3
+        },
+        {
+          "id": "30053",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "talents": [
+    {
+      "candidates": [
+        {
+          "name": {
+            "en": "New Comprehensive Encyclopedia",
+            "zh": "新编大百科全书",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Enemies staying within the attack range for over 10s take 7% increased damage from Chu Xun's attacks",
+            "zh": "在攻击范围内停留超过10秒的敌人，受到初旬攻击的伤害提升7%",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 1,
+            "level": 1,
+            "potential": 0
+          },
+          "blackboard": {
+            "trigger_delay": 10,
+            "damage_scale": 1.07
+          }
+        },
+        {
+          "name": {
+            "en": "New Comprehensive Encyclopedia",
+            "zh": "新编大百科全书",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Enemies staying within the attack range for over 10s take 10% <@ba.talpu>(+3%)</> increased damage from Chu Xun's attacks",
+            "zh": "在攻击范围内停留超过10秒的敌人，受到初旬攻击的伤害提升10%<@ba.talpu>（+3%）</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 1,
+            "level": 1,
+            "potential": 4
+          },
+          "blackboard": {
+            "trigger_delay": 10,
+            "damage_scale": 1.1
+          }
+        },
+        {
+          "name": {
+            "en": "New Comprehensive Encyclopedia",
+            "zh": "新编大百科全书",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Enemies staying within the attack range for over 10s take 12% increased damage from Chu Xun's attacks",
+            "zh": "在攻击范围内停留超过10秒的敌人，受到初旬攻击的伤害提升12%",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 2,
+            "level": 1,
+            "potential": 0
+          },
+          "blackboard": {
+            "trigger_delay": 10,
+            "damage_scale": 1.12
+          }
+        },
+        {
+          "name": {
+            "en": "New Comprehensive Encyclopedia",
+            "zh": "新编大百科全书",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "description": {
+            "en": "Enemies staying within the attack range for over 10s take 15% <@ba.talpu>(+3%)</> increased damage from Chu Xun's attacks",
+            "zh": "在攻击范围内停留超过10秒的敌人，受到初旬攻击的伤害提升15%<@ba.talpu>（+3%）</>",
+            "source": "machine",
+            "isMachineTranslation": true
+          },
+          "unlockCond": {
+            "phase": 2,
+            "level": 1,
+            "potential": 4
+          },
+          "blackboard": {
+            "trigger_delay": 10,
+            "damage_scale": 1.15
+          }
+        }
+      ]
+    }
+  ],
+  "potentialRanks": [
+    {
+      "type": "BUFF",
+      "description": {
+        "en": "DP Cost -1",
+        "zh": "部署费用-1",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "BUFF",
+      "description": {
+        "en": "Redeploy Time -10s",
+        "zh": "再部署时间-10秒",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "BUFF",
+      "description": {
+        "en": "DP Cost -1",
+        "zh": "部署费用-1",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "CUSTOM",
+      "description": {
+        "en": "Talent enhancement",
+        "zh": "天赋效果增强",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    },
+    {
+      "type": "BUFF",
+      "description": {
+        "en": "DP Cost -1",
+        "zh": "部署费用-1",
+        "source": "machine",
+        "isMachineTranslation": true
+      }
+    }
+  ],
+  "favorKeyFrames": [
+    {
+      "level": 0,
+      "data": {}
+    },
+    {
+      "level": 50,
+      "data": {
+        "maxHp": 150,
+        "atk": 40
+      }
+    }
+  ],
+  "modules": [
+    {
+      "id": "uniequip_001_renatu",
+      "name": {
+        "en": "Chu Xun's Badge",
+        "zh": "初旬证章",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "type": "INITIAL",
+      "typeName2": "",
+      "icon": "uniequip_001_renatu",
+      "description": {
+        "en": "Operator Chu Xun excels at dealing Arts damage to enemies while healing allies.\nPer Field Operations Department resolution,\nassigned to the Medic Operator class fulfilling Incantation Medic duties during field operations.\nThis badge is hereby awarded\nas proof.",
+        "zh": "干员初旬擅长在向敌人施术杀伤的同时疗愈友方\n根据外勤部门决议\n在外勤任务中划分为医疗干员，行使咒愈师职责\n特别颁发此证章\n以兹证明",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "servers": [
+        "cn"
+      ]
+    },
+    {
+      "id": "uniequip_002_renatu",
+      "name": {
+        "en": "\"Brand New Opening\"",
+        "zh": "“全新开放”",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "type": "ADVANCED",
+      "typeName2": "X",
+      "icon": "uniequip_002_renatu",
+      "description": {
+        "en": "May 22\nToday, the teacher took us to the zoo.\nThe guide was an older girl who studies animals. She said that many animals in the zoo now have larger enclosures, and there's even a room for treating infected animals—no other zoo has one, Londinium is the first, built together by a pharmaceutical company and the zoo...\nShe talked a lot, but I wasn't very interested. I just thought she must be really hot because she was wearing a full-body mascot costume. When it was free time, all the other classmates went to see the platypus, so I asked that older girl why she was dressed like that.\n\"...Because I hope everyone can focus on the exhibits themselves,\" she said. \"And strictly speaking, this is a Sargon speckled long-necked horned beast—you can tell by the pattern of the spots!\"\nShe pointed to her headgear, but honestly, I didn't care about that either.\n\"Don't you like animals?\"\n\"Not really, they smell.\"\nThat older girl seemed a little discouraged.\n\"And they probably don't like us either, right? With the sun out like this, having to come out and be stared at by so many people, if it were me, I wouldn't be happy about it either.\"\nBut it didn't matter if I wasn't happy about it. Actually, I didn't want to come at all today, but the teacher said everyone had to participate, and Mom wouldn't let me ask for leave.\n\"...Actually, I've thought that before too.\"\n\"Huh?\"\nI thought she would tell me I was wrong. Every time I talked like that, adults would say I was moving the goalposts or just being cheeky.\nBut that older girl didn't. She squatted down, making herself as tall as me.\n\"In the past, I used to think that maybe it's precisely because people like me and people like me like them that they're forced to live lives they don't actually like... It's our irresponsible 'love' that locked them up.\"\nHer voice came out from inside the headgear, sounding muffled.\n\"So before, when I was with them, even though I was happy, I also felt very guilty. Until later... I left for a few reasons.\"\n\"Where did you go?\"\n\"Many places. I met a lot of wonderful people, and thanks to them, I finally did what I once wanted to do but couldn't.\"\n\"Oh...\"\n\"...But I always think of everyone left behind at the zoo, so I came back to see if I could do something about it.\"\nThat older girl looked down at the guidebook in her hand, the exact things she had been talking about not long ago.\n\"However, once I actually started doing it, things were still harder than I imagined... It's like solving a problem that nobody knows the correct answer to.\"\nActually, I didn't understand what she was talking about, but her words reminded me of something: \"Right, answering questions!\"\nI rummaged through my schoolbag under the gaze of those plastic eyes.\n\"The teacher gave us homework, asking us to write about these animal questions... Can you, um, help me write them?\"\nActually, I wanted to say help me write them directly.\nI think that older girl smiled and said, \"Alright, let me see.\"\n\nMay 25\nI got a perfect score on my homework, and the teacher rewarded me with a plush horned beast doll.\nIt's very cute, and I like it a lot.",
+        "zh": "5月22日\n今天老师带我们去了动物园。\n给我们讲解的是一个研究动物的姐姐，她说现在园里许多动物住的地方都变得更大了，还有了一间给感染动物治病的房间——别的动物园都没有，伦蒂尼姆是第一个，是一家做药的公司和动物园一起盖的……\n她讲了很多，但我都不是很感兴趣，我只觉得她应该很热，因为她穿着一身连体玩偶服。等到自由活动的时候，其他同学都去看扁嘴兽了，我就问那个姐姐为什么穿成这样。\n“……因为我希望大家能专注于展区本身嘛。”她说，“而且准确来讲，这是萨尔贡花斑长颈角兽——可以从斑纹的形状辨认出来哦！”\n她指了指自己的头套，但其实我也不关心那个。\n“你不喜欢动物吗？”\n“不喜欢，它们臭臭的。”\n那个姐姐似乎有点沮丧。\n“而且它们也不喜欢我们吧？今天太阳这么大，还要出来被这么多人围着看，换我我也不乐意。”\n可我不乐意也没用。其实今天我根本不想来，但老师说每个人都必须参加，妈妈也不让我请假。\n“……其实我也这么想过。”\n“嗯？”\n我本来以为她会说我说得不对。每次我这么说话，大人们就会说我偷换概念、耍嘴皮子。\n可那个姐姐没有。她蹲了下来，变得和我一样高。\n“以前我会想，说不定正是因为我和像我一样的人喜欢它们，它们才会被迫过其实并不喜欢的生活……是我们那种不负责任的‘喜欢’把它们关了起来。”\n她的声音从头套里面传出来，听起来闷闷的。\n“所以从前和它们待在一起时，我虽然开心，但也会觉得很愧疚。直到后来……我因为一些原因离开了。”\n“你去哪里了？”\n“很多地方。我认识了许多很好的人，多亏有他们，我终于做到了曾经想做却没能做到的事。”\n“哦……”\n“……但我总会想起留在动物园里的大家，所以就又回来了，看看自己是不是能做到些什么。”\n那个姐姐看向手里拿着的导览手册，上面就是不久前她讲的那些东西。\n“不过，实际做起来后，事情还是比我想象中更难……就像在解一道没有人知道正确答案的题一样。”\n其实我没听懂她在说什么，但她的话让我想起了一件事：“对了，答题！”\n我在那双塑料眼珠疑惑的注视下翻起书包。\n“老师给我们布置了作业，让我们写这些关于动物的题……你能不能，呃，教我写？”\n其实我想说直接帮我写的。\n我觉得那个姐姐笑了，她说：“好，让我看看吧。”\n\n5月25日\n我的作业拿了满分，老师奖励了我一个毛绒角兽玩偶。\n它很可爱，我很喜欢。",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "servers": [
+        "cn"
+      ],
+      "itemCost": {
+        "1": [
+          {
+            "id": "mod_unlock_token",
+            "count": 2
+          },
+          {
+            "id": "31074",
+            "count": 3
+          },
+          {
+            "id": "4001",
+            "count": 40000
+          }
+        ],
+        "2": [
+          {
+            "id": "mod_unlock_token",
+            "count": 2
+          },
+          {
+            "id": "mod_update_token_1",
+            "count": 20
+          },
+          {
+            "id": "31014",
+            "count": 4
+          },
+          {
+            "id": "4001",
+            "count": 50000
+          }
+        ],
+        "3": [
+          {
+            "id": "mod_unlock_token",
+            "count": 2
+          },
+          {
+            "id": "mod_update_token_2",
+            "count": 8
+          },
+          {
+            "id": "31094",
+            "count": 5
+          },
+          {
+            "id": "4001",
+            "count": 60000
+          }
+        ]
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "stats": {
+            "max_hp": 100,
+            "atk": 20
+          },
+          "parts": [
+            {
+              "target": "TRAIT_DATA_ONLY",
+              "candidates": [
+                {
+                  "overrideDescription": {
+                    "en": "Deals <@ba.kw>Arts damage</>. Attacks heal a friendly Operator within range for <@ba.kw>{scale:0%}</> of the damage dealt",
+                    "zh": "攻击造成<@ba.kw>法术伤害</>，攻击敌人时为攻击范围内一名友方干员治疗相当于<@ba.kw>{scale:0%}</>伤害的生命值",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "scale": 0.6
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 2
+            },
+            {
+              "id": "31074",
+              "count": 3
+            },
+            {
+              "id": "4001",
+              "count": 40000
+            }
+          ]
+        },
+        {
+          "stage": 2,
+          "stats": {
+            "max_hp": 114,
+            "atk": 29
+          },
+          "parts": [
+            {
+              "target": "TRAIT_DATA_ONLY",
+              "candidates": [
+                {
+                  "overrideDescription": {
+                    "en": "Deals <@ba.kw>Arts damage</>. Attacks heal a friendly Operator within range for <@ba.kw>{scale:0%}</> of the damage dealt",
+                    "zh": "攻击造成<@ba.kw>法术伤害</>，攻击敌人时为攻击范围内一名友方干员治疗相当于<@ba.kw>{scale:0%}</>伤害的生命值",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "scale": 0.6
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT_DATA_ONLY",
+              "candidates": [
+                {
+                  "upgradeDescription": {
+                    "en": "Enemies staying within the attack range for over 9s take 14% increased damage from Chu Xun's attacks",
+                    "zh": "在攻击范围内停留超过9秒的敌人，受到初旬攻击的伤害提升14%",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "trigger_delay": 9,
+                    "damage_scale": 1.14
+                  },
+                  "requiredPotentialRank": 0
+                },
+                {
+                  "upgradeDescription": {
+                    "en": "Enemies staying within the attack range for over 9s take 17% <@ba.talpu>(+3%)</> increased damage from Chu Xun's attacks",
+                    "zh": "在攻击范围内停留超过9秒的敌人，受到初旬攻击的伤害提升17%<@ba.talpu>（+3%）</>",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "trigger_delay": 9,
+                    "damage_scale": 1.17
+                  },
+                  "requiredPotentialRank": 4
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 2
+            },
+            {
+              "id": "mod_update_token_1",
+              "count": 20
+            },
+            {
+              "id": "31014",
+              "count": 4
+            },
+            {
+              "id": "4001",
+              "count": 50000
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "stats": {
+            "max_hp": 130,
+            "atk": 40
+          },
+          "parts": [
+            {
+              "target": "TRAIT_DATA_ONLY",
+              "candidates": [
+                {
+                  "overrideDescription": {
+                    "en": "Deals <@ba.kw>Arts damage</>. Attacks heal a friendly Operator within range for <@ba.kw>{scale:0%}</> of the damage dealt",
+                    "zh": "攻击造成<@ba.kw>法术伤害</>，攻击敌人时为攻击范围内一名友方干员治疗相当于<@ba.kw>{scale:0%}</>伤害的生命值",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "scale": 0.6
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT_DATA_ONLY",
+              "candidates": [
+                {
+                  "upgradeDescription": {
+                    "en": "Enemies staying within the attack range for over 8s take 15% increased damage from Chu Xun's attacks",
+                    "zh": "在攻击范围内停留超过8秒的敌人，受到初旬攻击的伤害提升15%",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "trigger_delay": 8,
+                    "damage_scale": 1.15
+                  },
+                  "requiredPotentialRank": 0
+                },
+                {
+                  "upgradeDescription": {
+                    "en": "Enemies staying within the attack range for over 8s take 18% <@ba.talpu>(+3%)</> increased damage from Chu Xun's attacks",
+                    "zh": "在攻击范围内停留超过8秒的敌人，受到初旬攻击的伤害提升18%<@ba.talpu>（+3%）</>",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "trigger_delay": 8,
+                    "damage_scale": 1.18
+                  },
+                  "requiredPotentialRank": 4
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 2
+            },
+            {
+              "id": "mod_update_token_2",
+              "count": 8
+            },
+            {
+              "id": "31094",
+              "count": 5
+            },
+            {
+              "id": "4001",
+              "count": 60000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

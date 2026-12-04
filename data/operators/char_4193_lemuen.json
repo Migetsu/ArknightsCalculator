@@ -1812,6 +1812,320 @@
           ]
         }
       ]
+    },
+    {
+      "id": "uniequip_003_lemuen",
+      "name": {
+        "en": "Winning Odds",
+        "zh": "胜算",
+        "source": "machine",
+        "isMachineTranslation": true
+      },
+      "type": "ADVANCED",
+      "typeName2": "X",
+      "icon": "uniequip_003_lemuen",
+      "description": {
+        "en": "[Pending Translation]",
+        "zh": "莫斯提马，\n这是我给你写的第五封信，随信附上你的骰塔和骰子（虽然是全新的，但它们确实属于你），希望你能收到。\n我相信你不回复教皇厅方面的联络有你的理由，但合理的断联时限只到明天，按照万国信使相关的管理规则，明天之后你就会被标记为“存在叛逃风险”，进入准通缉状态。我从私人渠道得到了你曾在拉特兰东北方现身的消息。就此事我询问过阁下的意见，他给我的回复实质上等同于沉默。我认为那是他的宽容，而不是你们之间真的达成了默契。或者说你欺骗了他，对吗？\n我猜你并不在意被认为叛逃或被通缉，但我不会允许那种事情发生。既然阁下保持沉默，我会以我的方式来处理这件事。所以，如果你确实需要这个“被通缉状态”，回信，让我知晓。\n我当然有点生气。我还没有告诉菲亚梅塔这件事，她在进行铳骑训练，每周都会叫上我一起去你家。她说这是和以前一样，拿你家当周末俱乐部，但她显然只是在照看你的房子。上周打扫时，我失手摔坏了那个旧骰塔，我向菲亚梅塔保证会赔给你。如果“得不到你的原谅”，我就不得不向菲亚梅塔道歉了，并且解释我为什么没能得到你的谅解。或者我可以以另一种方式告诉她这件事，你觉得呢？\n我也想提醒你，我和你，我们都不是多么幸运的人。今时今日，也不是我们还能倚仗幸运的时候。我们的好运也许都将要见底了。六周以来，我几乎没有收到一条能让人稍觉宽慰的消息。我能接受你想要休息，也能接受你们想要离开——这里。我实际上已经接受了这件事。你们走在了我的前面，比起你们，我失去了一些时间。我也想过，或许你只是单纯地想回到原本的道路上。\n但真是那样吗，莫斯提马？我认为掷下的骰子无法回到骰塔的顶点，不存在命运不曾降临的选项。也许你和那个人一样，在关键时刻能做到随心所欲，但我已经输过一次了。给你写下这封信时，我的心中满是挥之不去的隐忧。莫斯提马，我也是会为你担心的……\n所以给我你的回答。你不必向我保证什么，只要以你的判断告诉我“蕾缪安需要知道的事”……若命运再度降临，让我握住那份胜算。莫斯提马，为了我，好吗？\n等你回来时，我保证我也会好好地向你道歉的。如果你会原谅我，就给我回信吧，我会一直等你、每天去看家门口的信箱的哦！\n\n爱你的，\n蕾缪安",
+        "source": "pending",
+        "isMachineTranslation": false
+      },
+      "servers": [
+        "cn"
+      ],
+      "itemCost": {
+        "1": [
+          {
+            "id": "mod_unlock_token",
+            "count": 4
+          },
+          {
+            "id": "30115",
+            "count": 2
+          },
+          {
+            "id": "4001",
+            "count": 80000
+          }
+        ],
+        "2": [
+          {
+            "id": "mod_unlock_token",
+            "count": 4
+          },
+          {
+            "id": "mod_update_token_1",
+            "count": 60
+          },
+          {
+            "id": "30155",
+            "count": 3
+          },
+          {
+            "id": "4001",
+            "count": 100000
+          }
+        ],
+        "3": [
+          {
+            "id": "mod_unlock_token",
+            "count": 4
+          },
+          {
+            "id": "mod_update_token_2",
+            "count": 20
+          },
+          {
+            "id": "30145",
+            "count": 4
+          },
+          {
+            "id": "4001",
+            "count": 120000
+          }
+        ]
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "stats": {
+            "atk": 80,
+            "def": 15
+          },
+          "parts": [
+            {
+              "target": "TRAIT_DATA_ONLY",
+              "candidates": [
+                {
+                  "additionalDescription": {
+                    "en": "Deal higher damage the further the target is (maximum increase of <@ba.kw>{damage_scale:0%}</>)",
+                    "zh": "攻击越远的敌人造成的伤害越高（最高提升<@ba.kw>{damage_scale:0%}</>）",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "max_dist": 4.5,
+                    "min_dist": 1,
+                    "damage_scale": 0.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT",
+              "candidates": [
+                {
+                  "blackboard": {
+                    "max_dist": 4.5,
+                    "min_dist": 1,
+                    "damage_scale": 0.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 4
+            },
+            {
+              "id": "30115",
+              "count": 2
+            },
+            {
+              "id": "4001",
+              "count": 80000
+            }
+          ]
+        },
+        {
+          "stage": 2,
+          "stats": {
+            "atk": 100,
+            "def": 18
+          },
+          "parts": [
+            {
+              "target": "TRAIT_DATA_ONLY",
+              "candidates": [
+                {
+                  "additionalDescription": {
+                    "en": "Deal higher damage the further the target is (maximum increase of <@ba.kw>{damage_scale:0%}</>)",
+                    "zh": "攻击越远的敌人造成的伤害越高（最高提升<@ba.kw>{damage_scale:0%}</>）",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "max_dist": 4.5,
+                    "min_dist": 1,
+                    "damage_scale": 0.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT",
+              "candidates": [
+                {
+                  "blackboard": {
+                    "max_dist": 4.5,
+                    "min_dist": 1,
+                    "damage_scale": 0.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT",
+              "candidates": [
+                {
+                  "upgradeDescription": {
+                    "en": "Elite or Leader enemies become wanted after staying within the attack range of Laterano operators for more than 7 seconds, taking 19% increased damage from Laterano operators, and damage from Lemuen is further increased to 25%; Lemuen can attack all wanted targets",
+                    "zh": "精英或领袖敌人在拉特兰干员的攻击范围内停留超过7秒后被通缉，受到来自拉特兰干员的伤害提升19%，来自蕾缪安的伤害改为提升25%；蕾缪安可以攻击到所有被通缉的目标",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "interval": 7,
+                    "damage_scale": 1.19,
+                    "damage_scale_add": 0.06
+                  },
+                  "requiredPotentialRank": 0
+                },
+                {
+                  "upgradeDescription": {
+                    "en": "Elite or Leader enemies become wanted after staying within the attack range of Laterano operators for more than 5 <@ba.talpu>（-2）</> seconds, taking 22% <@ba.talpu>（+3%）</> increased damage from Laterano operators, and damage from Lemuen is further increased to 28% <@ba.talpu>（+3%）</>; Lemuen can attack all wanted targets",
+                    "zh": "精英或领袖敌人在拉特兰干员的攻击范围内停留超过5<@ba.talpu>（-2）</>秒后被通缉，受到来自拉特兰干员的伤害提升22%<@ba.talpu>（+3%）</>，来自蕾缪安的伤害改为提升28%<@ba.talpu>（+3%）</>；蕾缪安可以攻击到所有被通缉的目标",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "interval": 5,
+                    "damage_scale": 1.22,
+                    "damage_scale_add": 0.06
+                  },
+                  "requiredPotentialRank": 4
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 4
+            },
+            {
+              "id": "mod_update_token_1",
+              "count": 60
+            },
+            {
+              "id": "30155",
+              "count": 3
+            },
+            {
+              "id": "4001",
+              "count": 100000
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "stats": {
+            "atk": 120,
+            "def": 20
+          },
+          "parts": [
+            {
+              "target": "TRAIT_DATA_ONLY",
+              "candidates": [
+                {
+                  "additionalDescription": {
+                    "en": "Deal higher damage the further the target is (maximum increase of <@ba.kw>{damage_scale:0%}</>)",
+                    "zh": "攻击越远的敌人造成的伤害越高（最高提升<@ba.kw>{damage_scale:0%}</>）",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "max_dist": 4.5,
+                    "min_dist": 1,
+                    "damage_scale": 0.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT",
+              "candidates": [
+                {
+                  "blackboard": {
+                    "max_dist": 4.5,
+                    "min_dist": 1,
+                    "damage_scale": 0.15
+                  },
+                  "requiredPotentialRank": 0
+                }
+              ]
+            },
+            {
+              "target": "TALENT",
+              "candidates": [
+                {
+                  "upgradeDescription": {
+                    "en": "Elite or Leader enemies become wanted after staying within the attack range of Laterano operators for more than 6 seconds, taking 22% increased damage from Laterano operators, and damage from Lemuen is further increased to 32%; Lemuen can attack all wanted targets",
+                    "zh": "精英或领袖敌人在拉特兰干员的攻击范围内停留超过6秒后被通缉，受到来自拉特兰干员的伤害提升22%，来自蕾缪安的伤害改为提升32%；蕾缪安可以攻击到所有被通缉的目标",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "interval": 6,
+                    "damage_scale": 1.22,
+                    "damage_scale_add": 0.1
+                  },
+                  "requiredPotentialRank": 0
+                },
+                {
+                  "upgradeDescription": {
+                    "en": "Elite or Leader enemies become wanted after staying within the attack range of Laterano operators for more than 4 <@ba.talpu>（-2）</> seconds, taking 25% <@ba.talpu>（+3%）</> increased damage from Laterano operators, and damage from Lemuen is further increased to 35% <@ba.talpu>（+3%）</>; Lemuen can attack all wanted targets",
+                    "zh": "精英或领袖敌人在拉特兰干员的攻击范围内停留超过4<@ba.talpu>（-2）</>秒后被通缉，受到来自拉特兰干员的伤害提升25%<@ba.talpu>（+3%）</>，来自蕾缪安的伤害改为提升35%<@ba.talpu>（+3%）</>；蕾缪安可以攻击到所有被通缉的目标",
+                    "source": "machine",
+                    "isMachineTranslation": true
+                  },
+                  "blackboard": {
+                    "interval": 4,
+                    "damage_scale": 1.25,
+                    "damage_scale_add": 0.1
+                  },
+                  "requiredPotentialRank": 4
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "id": "mod_unlock_token",
+              "count": 4
+            },
+            {
+              "id": "mod_update_token_2",
+              "count": 20
+            },
+            {
+              "id": "30145",
+              "count": 4
+            },
+            {
+              "id": "4001",
+              "count": 120000
+            }
+          ]
+        }
+      ]
     }
   ]
 }
