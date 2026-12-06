@@ -36,7 +36,7 @@ export const OPTIMIZED_ASSETS_CDN = `https://cdn.jsdelivr.net/gh/Migetsu/arkcalc
  * Pinned resource commit from yuanyan3060/ArknightsGameResource.
  * Matches DATA_SOURCES_CONFIG.assets.commit.
  */
-export const ASSET_REPO_COMMIT = '970744f13fc4536f34244882f811d19ed1c64323'
+export const ASSET_REPO_COMMIT = 'b854ea05e5cb7e76f2be0f4830e7d7ae789e992a'
 
 const REPO_OWNER = 'yuanyan3060'
 const REPO_NAME = 'ArknightsGameResource'
