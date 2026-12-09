@@ -35,6 +35,8 @@ interface RawPenguinStageExistence {
 
 interface RawPenguinStageMeta {
   stageId: string
+  /** Current drop list published by Penguin (from game data); stale matrix rows are filtered against it. */
+  dropInfos?: Array<{ itemId?: string }>
   existence?: {
     CN?: RawPenguinStageExistence
     US?: RawPenguinStageExistence
@@ -116,6 +118,16 @@ export async function fetchAndNormalizePenguin(
     }
   }
 
+  const allowedItemsByStage = new Map<string, Set<string>>()
+  for (const ps of penguinStages) {
+    const items = new Set(
+      (ps.dropInfos ?? [])
+        .map((info) => info.itemId)
+        .filter((itemId): itemId is string => typeof itemId === 'string' && itemId.length > 0),
+    )
+    if (items.size > 0) allowedItemsByStage.set(ps.stageId, items)
+  }
+
   const matrixData = await fetchWithCache<RawMatrixResponse>(
     `https://penguin-stats.io/PenguinStats/api/v2/result/matrix?server=${serverParam}`,
     `matrix_${server}.json`,
@@ -128,6 +140,12 @@ export async function fetchAndNormalizePenguin(
   for (const entry of matrixData.matrix) {
     if (entry.times < minSampleSize) continue
     if (entry.quantity <= 0) continue
+
+    const allowedItems = allowedItemsByStage.get(entry.stageId)
+    // A stage's drop table can change between game updates while Penguin keeps the
+    // old rows forever (e.g. 14-11 used to drop Compound Cutting Fluid). Only the
+    // items in the stage's current drop list may be used.
+    if (allowedItems && !allowedItems.has(entry.itemId)) continue
 
     const stage = stagesMap[entry.stageId]
     // Filter: stage must match real game data and exist on this server

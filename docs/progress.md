@@ -2535,3 +2535,10 @@
   - **Found during the dedicated-stage verification:** the settings default for `dropDataServer` was `cn`, and the server-side render has no localStorage, so the first paint of `/farming` always used CN drop data. Plans therefore included CN-only event stages (GT-4, OS-7, 17-5, MN-4) that do not exist on Global, and the prologue/0-7 merge was bypassed until the user toggled the server manually.
   - **Fix:** default (and reset) is now **global**; the farming API cache dropped from 1 hour to 5 minutes so a new deploy's stage data reaches clients promptly. Explicit CN selection still works and is persisted per device.
   - **Verification:** with the captured account state and no stored override the page now plans against the Global snapshot, uses 0-7 for Sugar Substitute and contains no CN-only event stages.
+
+- **Task 79 — Stale Penguin Drop Patterns Filtered (`fix/penguin-current-drop-list`, `fix/farming-dedicated-stages` follow-up):**
+  - **Reported:** the plan farmed Compound Cutting Fluid on 14-11, but the current in-game stage no longer drops it.
+  - **Root cause:** Penguin's matrix keeps rows from **ended drop patterns** forever. For `main_14-10` (code 14-11) the Compound Cutting Fluid row ended in 2024, while the stage's current pattern drops Device/Sugar/etc. The pipeline aggregated both, so a 70.8% stale rate survived.
+  - **Fix:** `fetch-penguin` now filters matrix rows against the stage's **current `dropInfos`** published by Penguin's stages API; items no longer in the stage's drop list are discarded. Prologue merge and dedicated-stage selection stay in place.
+  - **Verified:** regenerated `data/penguin/{us,cn,benchmark}.json` (US 188 active stages); 14-11 no longer has 31053, and the account plan farms Compound Cutting Fluid on **12-17** (45.1%/run, 36 to farm) instead. Total plan sanity 16 188; Sugar Substitute still on 0-7.
+  - **Tests:** farming-data/optimizer suites updated for the regenerated snapshot; full suite 129 files / 1 057 tests, `eslint`, `typecheck`, `i18n:check` green.
