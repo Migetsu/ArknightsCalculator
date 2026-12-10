@@ -64,7 +64,7 @@ export const DATA_SOURCES_CONFIG: DataSourcesConfig = {
     cn: {
       repo: 'SanityGoneAK/arknights-gamedata',
       branch: 'main',
-      commit: 'e2bd856ad99be258ce75cf4830484140a824dc08',
+      commit: '5e5e3d2fd8b33a7a1bdca1923d70d4ac0bd0424c',
       locale: 'cn',
       tables: [
         'character_table.json',
@@ -85,7 +85,7 @@ export const DATA_SOURCES_CONFIG: DataSourcesConfig = {
     en: {
       repo: 'SanityGoneAK/arknights-gamedata',
       branch: 'main',
-      commit: 'e2bd856ad99be258ce75cf4830484140a824dc08',
+      commit: '5e5e3d2fd8b33a7a1bdca1923d70d4ac0bd0424c',
       locale: 'en',
       tables: [
         'character_table.json',
