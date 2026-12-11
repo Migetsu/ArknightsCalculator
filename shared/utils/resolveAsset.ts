@@ -29,14 +29,14 @@ export interface ResolveAssetOptions {
 /**
  * Pinned commit for pre-rendered optimized WebP assets repository (Migetsu/arkcalc-assets).
  */
-export const OPTIMIZED_ASSETS_COMMIT = 'b1469ad29f4f80aeb149d2efbc11f43ff3b07ab1'
+export const OPTIMIZED_ASSETS_COMMIT = 'eec4829496b03aecd2666f38061c33d32eb964e7'
 export const OPTIMIZED_ASSETS_CDN = `https://cdn.jsdelivr.net/gh/Migetsu/arkcalc-assets@${OPTIMIZED_ASSETS_COMMIT}`
 
 /**
  * Pinned resource commit from yuanyan3060/ArknightsGameResource.
  * Matches DATA_SOURCES_CONFIG.assets.commit.
  */
-export const ASSET_REPO_COMMIT = 'bc93aa6d49aa4303594c4802c9475b3a696f7ae5'
+export const ASSET_REPO_COMMIT = 'a1728f46fe6a072c8a350d828d42eb3d95659d01'
 
 const REPO_OWNER = 'yuanyan3060'
 const REPO_NAME = 'ArknightsGameResource'
