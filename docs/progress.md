@@ -2542,3 +2542,13 @@
   - **Fix:** `fetch-penguin` now filters matrix rows against the stage's **current `dropInfos`** published by Penguin's stages API; items no longer in the stage's drop list are discarded. Prologue merge and dedicated-stage selection stay in place.
   - **Verified:** regenerated `data/penguin/{us,cn,benchmark}.json` (US 188 active stages); 14-11 no longer has 31053, and the account plan farms Compound Cutting Fluid on **12-17** (45.1%/run, 36 to farm) instead. Total plan sanity 16 188; Sugar Substitute still on 0-7.
   - **Tests:** farming-data/optimizer suites updated for the regenerated snapshot; full suite 129 files / 1 057 tests, `eslint`, `typecheck`, `i18n:check` green.
+
+- **Task 80 — Only Currently Farmable Stages (`fix/farming-farmable-stages`):**
+  - **Reported:** Loxic Kohl planned on GT-5 (44.5%/run, 15 AP) instead of 14-18 (74.5%/run, 24 AP) from Penguin.
+  - **Root causes:** (1) archived event stages (`a001_05_perm` → GT-5, `act*_perm` → DM-7/WD-8, side-story `S2-6`) still carry drop rows and were treated as farmable; (2) `tough_*` (Adverse) stages were discarded when a `main_*` variant existed, so 14-18's 74.5% row was replaced by the 65% standard one; (3) the 300-sample threshold hid 14-18 entirely (146/149 samples).
+  - **Fixes:**
+    - Candidate stages are limited to numbered main-story stages, `DAILY` supply stages and events whose close time is still in the future; archived events and `S*` side stories are excluded.
+    - `tough_*` stages are no longer dropped, so Adverse rates can win.
+    - `DEFAULT_MIN_SAMPLE_SIZE` lowered to 100 (14-18 standard/tough included; 0-7 and other stable stages unaffected).
+  - **Verified on the account:** Loxic Kohl → **14-18 (Adverse) ×19, 74.5%/run**; Sugar Substitute → **0-7 ×9**; Compound Cutting Fluid → **14-15 ×71**; no GT-5/DM-7/WD-8/S2-6. Plan sanity 16 069; every `To farm` integer and reconciled.
+  - **Tests:** optimizer fixture updated to a main-story code; full suite 129 files / 1 057 tests, `typecheck` green. Data growth 0.55% of `data/`.

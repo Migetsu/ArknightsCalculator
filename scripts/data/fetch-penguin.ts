@@ -8,7 +8,7 @@ import {
 } from '../../shared/schemas/farming'
 import type { Stage } from '../../shared/schemas/stage'
 
-const DEFAULT_MIN_SAMPLE_SIZE = 300
+const DEFAULT_MIN_SAMPLE_SIZE = 100
 const USER_AGENT = 'ArknightsCalculator/1.0 (+https://github.com/Migetsu/ArknightsCalculator)'
 const CACHE_DIR = path.resolve(process.cwd(), '.cache/penguin')
 const DATA_DIR = path.resolve(process.cwd(), 'data/penguin')

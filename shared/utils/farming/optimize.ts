@@ -556,16 +556,26 @@ export function optimizeFarming(
     if (stage.apCost <= 0) continue
     if (!isStageCurrentlyOpen(stage, now)) continue
 
-    // Deduplicate tough_* stages when canonical main_* exists
-    if (stage.stageId.startsWith('tough_')) {
-      const mainId = stage.stageId.replace(/^tough_/, 'main_')
-      if (stageMatrices[mainId]) continue
-    }
-
     if (stagesMap) {
       const meta = stagesMap[stage.stageId]
       if (!meta || meta.matchedGameData === false) continue
       if (!meta.servers.includes(server)) continue
+      // Only currently farmable stages: numbered main-story stages, guaranteed
+      // supply stages (CE/LS/PR/AP) and events whose window is still open.
+      // Archived side stories (S2-6, GT-5, DM-7, ...) still carry drop data but
+      // cannot be farmed outside their event.
+      const isMainStory =
+        (meta.stageType === undefined || meta.stageType === 'MAIN') && !/^S\d/i.test(meta.code)
+      const isDailyStage = meta.stageType === 'DAILY'
+      const isGuaranteedSupply = GUARANTEED_SUPPLY_STAGES.some(
+        (supply) => supply.stageId === stage.stageId,
+      )
+      const isLiveEvent =
+        meta.stageType === 'ACTIVITY' &&
+        typeof stage.closeTime === 'number' &&
+        stage.closeTime > now &&
+        (typeof stage.openTime !== 'number' || stage.openTime <= now)
+      if (!isMainStory && !isDailyStage && !isGuaranteedSupply && !isLiveEvent) continue
     }
 
     if (availableSet && !availableSet.has(stage.stageId)) continue
