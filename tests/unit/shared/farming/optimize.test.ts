@@ -45,7 +45,7 @@ describe('Farming Optimization Core (shared/utils/farming/optimize)', () => {
     },
     'stage_s3-2': {
       stageId: 'stage_s3-2',
-      code: 'S3-2',
+      code: '3-2',
       apCost: 15,
       drops: [
         { itemId: '30023', quantity: 200, times: 500, dropRate: 0.4 }, // Sugar T3
@@ -82,8 +82,8 @@ describe('Farming Optimization Core (shared/utils/farming/optimize)', () => {
     },
     'stage_s3-2': {
       stageId: 'stage_s3-2',
-      code: 'S3-2',
-      name: { en: 'S3-2', zh: 'S3-2', source: 'official', isMachineTranslation: false },
+      code: '3-2',
+      name: { en: '3-2', zh: '3-2', source: 'official', isMachineTranslation: false },
       stageType: 'MAIN',
       apCost: 15,
       matchedGameData: true,
