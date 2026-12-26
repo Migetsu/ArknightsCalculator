@@ -36,7 +36,7 @@ export const OPTIMIZED_ASSETS_CDN = `https://cdn.jsdelivr.net/gh/Migetsu/arkcalc
  * Pinned resource commit from yuanyan3060/ArknightsGameResource.
  * Matches DATA_SOURCES_CONFIG.assets.commit.
  */
-export const ASSET_REPO_COMMIT = 'e75bb15c4fb72d2a6599ac0ec1c05a7576746612'
+export const ASSET_REPO_COMMIT = '1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb'
 
 const REPO_OWNER = 'yuanyan3060'
 const REPO_NAME = 'ArknightsGameResource'
@@ -67,7 +67,7 @@ export const SECONDARY_EQUIP_CDN_BASE = `https://cdn.statically.io/gh/${EQUIP_RE
  */
 export const FEXLI_REPO_OWNER = 'fexli'
 export const FEXLI_REPO_NAME = 'ArknightsResource'
-export const FEXLI_REPO_COMMIT = '6def0f62d59cbdf42f07046cb0064d07c53be578'
+export const FEXLI_REPO_COMMIT = 'd414c94f2fa2de1506901760ff9ccd823b864050'
 
 export const PRIMARY_FEXLI_CDN_BASE = `https://cdn.jsdelivr.net/gh/${FEXLI_REPO_OWNER}/${FEXLI_REPO_NAME}@${FEXLI_REPO_COMMIT}`
 export const SECONDARY_FEXLI_CDN_BASE = `https://cdn.statically.io/gh/${FEXLI_REPO_OWNER}/${FEXLI_REPO_NAME}/${FEXLI_REPO_COMMIT}`
